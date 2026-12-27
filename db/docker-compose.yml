@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16
+    container_name: finland-db
+    environment:
+      POSTGRES_DB: finland
+      POSTGRES_USER: finland
+      POSTGRES_PASSWORD: finland
+    ports:
+      - "5432:5432"
+    volumes:
+      - finland_pgdata:/var/lib/postgresql/data
+      - ./schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+volumes:
+  finland_pgdata:
