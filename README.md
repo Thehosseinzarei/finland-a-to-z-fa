@@ -12,3 +12,12 @@
 
 ## وضعیت
 در حال ساخت. موجودی و پوشش استخراج: [INVENTORY-fa.md](INVENTORY-fa.md)
+
+## دیتابیس و اینفوگرافیک
+- دیتابیس PostgreSQL/SQLite: [db/README-fa.md](db/README-fa.md)
+- اینفوگرافیک‌ها: [infographics](infographics)
+
+![پرتکرارترین موضوع سؤال‌ها](infographics/top-topics.png)
+![پیام و سؤال در هر گروه](infographics/groups.png)
+![خط زمانی](infographics/timeline.png)
+![پول و تمکن - اعداد رسمی](infographics/money-official.png)
